@@ -17,7 +17,7 @@ export default function RTE({name, control, label, defaultValue =""}) {  //lsbel
     control={control}
     render={({field: {onChange}}) => (  //field is a particular word or sentence selected in the Editor
         <Editor
-        apiKey="c95q44dar4llrs3fj1v0ae8fs6k732iypxdbcc1ldnh2s7jb"  //apiKey is unique key to identify the user
+        apiKey="jgb7559lgfxiw5gu1cr50jrlrr9wh0n418xxzelvilkjxmwi"  //apiKey is unique key to identify the user
         initialValue={defaultValue}
         init={{
             initialValue: defaultValue,
